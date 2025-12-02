@@ -1,3 +1,5 @@
+# ONWARDS TO RESCRIPT 12 - MODULE 3
+
 # Future
 
 > Cancellable futures for ReScript
@@ -53,7 +55,7 @@ See the details in [the interface file](./src/Future.resi)
 
 ### Extract
 
-- `get(future, cb) => unit`: Executes `cb` with `future`'s resolved value 
+- `get(future, cb) => unit`: Executes `cb` with `future`'s resolved value
 
 ### Transform
 
@@ -65,7 +67,6 @@ See the details in [the interface file](./src/Future.resi)
 - `isPending(future) => bool`
 - `isCancelled(future) => bool`
 - `isResolved(future) => bool`
-
 
 ### Result transforms
 
@@ -112,7 +113,7 @@ let valueFromServer = Future.make(resolve => {
   Some(() => cancelRequest(request))
 })
 
-let deserializedValueFromServer = 
+let deserializedValueFromServer =
   valueFromServer->Future.map(deserialize)
 
 Future.cancel(valueFromServer)
